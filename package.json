@@ -1,0 +1,22 @@
+{
+  "name": "exercicio-final-k6",
+  "version": "1.0.0",
+  "description": "**Testes de Performance utilizando K6**",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "k6 run test/k6/index.js",
+    "test:closed": "k6 run -e LOAD_MODEL=closed test/k6/index.js",
+    "test:open": "k6 run -e LOAD_MODEL=open test/k6/index.js",
+    "test:both": "k6 run -e LOAD_MODEL=both test/k6/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/k6": "^2.4.1"
+  }
+}

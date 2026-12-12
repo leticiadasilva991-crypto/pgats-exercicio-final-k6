@@ -1,0 +1,44 @@
+[
+  {
+    "name": "busca-notebooks",
+    "query": "Notebook",
+    "category": "Computers",
+    "page": 1,
+    "limit": 10,
+    "product": {
+      "name": "Notebook de teste de performance",
+      "description": "Produto criado pelo setup da suíte k6",
+      "categoryId": 2,
+      "price": 4599.9,
+      "stock": 100
+    }
+  },
+  {
+    "name": "busca-smartphones",
+    "query": "Smartphone",
+    "category": "Smartphones",
+    "page": 1,
+    "limit": 10,
+    "product": {
+      "name": "Smartphone de teste de performance",
+      "description": "Produto criado pelo setup da suíte k6",
+      "categoryId": 3,
+      "price": 1899.9,
+      "stock": 80
+    }
+  },
+  {
+    "name": "busca-audio",
+    "query": "Headphone",
+    "category": "Audio",
+    "page": 1,
+    "limit": 10,
+    "product": {
+      "name": "Fone de teste de performance",
+      "description": "Produto criado pelo setup da suíte k6",
+      "categoryId": 8,
+      "price": 399.9,
+      "stock": 60
+    }
+  }
+]

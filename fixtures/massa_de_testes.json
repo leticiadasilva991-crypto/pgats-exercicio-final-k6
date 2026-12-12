@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Fone Bluetooth",
+    "description": "Fone sem fio para teste de carga",
+    "categoryId": 1,
+    "price": 149.9,
+    "stock": 25
+  },
+  {
+    "name": "Teclado Mecanico",
+    "description": "Teclado mecanico para teste de carga",
+    "categoryId": 1,
+    "price": 289.9,
+    "stock": 18
+  },
+  {
+    "name": "Mouse Gamer",
+    "description": "Mouse para teste de carga",
+    "categoryId": 1,
+    "price": 119.9,
+    "stock": 32
+  }
+]

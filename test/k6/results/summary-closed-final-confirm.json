@@ -1,0 +1,754 @@
+﻿{
+    "root_group":  {
+                       "groups":  [
+                                      {
+                                          "id":  "5c0f8025f7e0b6654089e5b00e950f1a",
+                                          "groups":  [
+
+                                                     ],
+                                          "checks":  [
+                                                         {
+                                                             "name":  "/auth/login: status HTTP 200",
+                                                             "path":  "::setup::/auth/login: status HTTP 200",
+                                                             "id":  "1e5852d0567d3285dfe26225cdaced37",
+                                                             "passes":  4,
+                                                             "fails":  0
+                                                         },
+                                                         {
+                                                             "path":  "::setup::/auth/login: conteÃºdo esperado",
+                                                             "id":  "13988000189183764886586a7637e131",
+                                                             "passes":  4,
+                                                             "fails":  0,
+                                                             "name":  "/auth/login: conteÃºdo esperado"
+                                                         },
+                                                         {
+                                                             "path":  "::setup::/auth/register: status HTTP 201",
+                                                             "id":  "2c8b0a27a49ea5daa7c663e4c170afbb",
+                                                             "passes":  3,
+                                                             "fails":  0,
+                                                             "name":  "/auth/register: status HTTP 201"
+                                                         },
+                                                         {
+                                                             "name":  "/auth/register: conteÃºdo esperado",
+                                                             "path":  "::setup::/auth/register: conteÃºdo esperado",
+                                                             "id":  "a89b1ffe61ef57ef2eeb5118332af691",
+                                                             "passes":  3,
+                                                             "fails":  0
+                                                         },
+                                                         {
+                                                             "name":  "/products: status HTTP 201",
+                                                             "path":  "::setup::/products: status HTTP 201",
+                                                             "id":  "5928bba4fc97d986fd52fd1f57fdcd4b",
+                                                             "passes":  1,
+                                                             "fails":  0
+                                                         },
+                                                         {
+                                                             "name":  "/products: conteÃºdo esperado",
+                                                             "path":  "::setup::/products: conteÃºdo esperado",
+                                                             "id":  "e1a8ca27a5d0a0c625ced5446087eff0",
+                                                             "passes":  1,
+                                                             "fails":  0
+                                                         }
+                                                     ],
+                                          "name":  "setup",
+                                          "path":  "::setup"
+                                      }
+                                  ],
+                       "checks":  [
+                                      {
+                                          "name":  "/products: status HTTP 200",
+                                          "path":  "::/products: status HTTP 200",
+                                          "id":  "4a8e5af4cd8cf479c76693a0676cf7b1",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "name":  "/products: conteÃºdo esperado",
+                                          "path":  "::/products: conteÃºdo esperado",
+                                          "id":  "38df4dc14c3b050bdaec212b835ce58a",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "passes":  9,
+                                          "fails":  0,
+                                          "name":  "/search/products: status HTTP 200",
+                                          "path":  "::/search/products: status HTTP 200",
+                                          "id":  "d201b66fd4bb3a697b5508fc716ab41a"
+                                      },
+                                      {
+                                          "name":  "/search/products: conteÃºdo esperado",
+                                          "path":  "::/search/products: conteÃºdo esperado",
+                                          "id":  "590abe70745a8b0f0f7c2153d17a7a5f",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "fails":  0,
+                                          "name":  "/products/{id}: status HTTP 200",
+                                          "path":  "::/products/{id}: status HTTP 200",
+                                          "id":  "d8ac8ba46e8c2c4bdd93955839ecc946",
+                                          "passes":  9
+                                      },
+                                      {
+                                          "name":  "/products/{id}: conteÃºdo esperado",
+                                          "path":  "::/products/{id}: conteÃºdo esperado",
+                                          "id":  "a0e3cfa8bc397df489d3de37717266c8",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "name":  "/products/{id}/stock: status HTTP 200",
+                                          "path":  "::/products/{id}/stock: status HTTP 200",
+                                          "id":  "a528299dee51dd081a7c68bf0efab6c7",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "path":  "::/products/{id}/stock: conteÃºdo esperado",
+                                          "id":  "6e34525ca127ba1b03f45aefb0a897d3",
+                                          "passes":  9,
+                                          "fails":  0,
+                                          "name":  "/products/{id}/stock: conteÃºdo esperado"
+                                      },
+                                      {
+                                          "name":  "/categories: status HTTP 200",
+                                          "path":  "::/categories: status HTTP 200",
+                                          "id":  "ee1cc7dc6e7b3564c99f3b56ffb1f6fb",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "name":  "/categories: conteÃºdo esperado",
+                                          "path":  "::/categories: conteÃºdo esperado",
+                                          "id":  "d3f5f8c85d05cf0a0fb2c6b1d234ca1c",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "name":  "/auth/me: status HTTP 200",
+                                          "path":  "::/auth/me: status HTTP 200",
+                                          "id":  "09541f97e1438dd009975bd9e96ccfd2",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "name":  "/auth/me: conteÃºdo esperado",
+                                          "path":  "::/auth/me: conteÃºdo esperado",
+                                          "id":  "dfa9678243a10ccee6c8bbb1306d4b98",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "name":  "/cart: status HTTP 200",
+                                          "path":  "::/cart: status HTTP 200",
+                                          "id":  "595400a21f5a161762fb9257eb1d7943",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "fails":  0,
+                                          "name":  "/cart: conteÃºdo esperado",
+                                          "path":  "::/cart: conteÃºdo esperado",
+                                          "id":  "97d580566668c76e2899830c0eabe39a",
+                                          "passes":  9
+                                      },
+                                      {
+                                          "name":  "/orders: status HTTP 200",
+                                          "path":  "::/orders: status HTTP 200",
+                                          "id":  "736f2c01db01e7e3f43bcb2a2e436ef3",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "id":  "fef388619707009865c4d1f26920b66b",
+                                          "passes":  9,
+                                          "fails":  0,
+                                          "name":  "/orders: conteÃºdo esperado",
+                                          "path":  "::/orders: conteÃºdo esperado"
+                                      },
+                                      {
+                                          "name":  "/users/me: status HTTP 200",
+                                          "path":  "::/users/me: status HTTP 200",
+                                          "id":  "a5eb760bd469b4e2b2ec76b053f78b2b",
+                                          "passes":  9,
+                                          "fails":  0
+                                      },
+                                      {
+                                          "name":  "/users/me: conteÃºdo esperado",
+                                          "path":  "::/users/me: conteÃºdo esperado",
+                                          "id":  "4ab0a1a289ce9c025ad6cce3ed0b1627",
+                                          "passes":  9,
+                                          "fails":  0
+                                      }
+                                  ],
+                       "name":  "",
+                       "path":  "",
+                       "id":  "d41d8cd98f00b204e9800998ecf8427e"
+                   },
+    "options":  {
+                    "summaryTimeUnit":  "",
+                    "noColor":  false,
+                    "summaryTrendStats":  [
+                                              "avg",
+                                              "min",
+                                              "med",
+                                              "max",
+                                              "p(90)",
+                                              "p(95)"
+                                          ]
+                },
+    "state":  {
+                  "isStdOutTTY":  false,
+                  "isStdErrTTY":  false,
+                  "testRunDurationMs":  40355.8476
+              },
+    "metrics":  {
+                    "checks":  {
+                                   "type":  "rate",
+                                   "contains":  "default",
+                                   "values":  {
+                                                  "rate":  1,
+                                                  "passes":  178,
+                                                  "fails":  0
+                                              }
+                               },
+                    "http_req_connecting":  {
+                                                "type":  "trend",
+                                                "contains":  "time",
+                                                "values":  {
+                                                               "p(90)":  0,
+                                                               "p(95)":  0,
+                                                               "avg":  0.05949887640449438,
+                                                               "min":  0,
+                                                               "med":  0,
+                                                               "max":  1.5158
+                                                           }
+                                            },
+                    "endpoint_app_errors{endpoint:/products}":  {
+                                                                    "type":  "rate",
+                                                                    "contains":  "default",
+                                                                    "values":  {
+                                                                                   "rate":  0,
+                                                                                   "passes":  0,
+                                                                                   "fails":  10
+                                                                               },
+                                                                    "thresholds":  {
+                                                                                       "rate\u003c=0.01":  {
+                                                                                                               "ok":  true
+                                                                                                           }
+                                                                                   }
+                                                                },
+                    "endpoint_app_errors{endpoint:/auth/register}":  {
+                                                                         "type":  "rate",
+                                                                         "contains":  "default",
+                                                                         "values":  {
+                                                                                        "rate":  0,
+                                                                                        "passes":  0,
+                                                                                        "fails":  3
+                                                                                    },
+                                                                         "thresholds":  {
+                                                                                            "rate\u003c=0.01":  {
+                                                                                                                    "ok":  true
+                                                                                                                }
+                                                                                        }
+                                                                     },
+                    "endpoint_requests":  {
+                                              "type":  "counter",
+                                              "contains":  "default",
+                                              "values":  {
+                                                             "count":  89,
+                                                             "rate":  2.2053805159081827
+                                                         }
+                                          },
+                    "endpoint_duration{endpoint:/auth/login}":  {
+                                                                    "contains":  "time",
+                                                                    "values":  {
+                                                                                   "avg":  27.809725,
+                                                                                   "min":  6.0615,
+                                                                                   "med":  33.98595,
+                                                                                   "max":  37.2055,
+                                                                                   "p(90)":  36.78649,
+                                                                                   "p(95)":  36.995995
+                                                                               },
+                                                                    "thresholds":  {
+                                                                                       "avg\u003c=400":  {
+                                                                                                             "ok":  true
+                                                                                                         }
+                                                                                   },
+                                                                    "type":  "trend"
+                                                                },
+                    "vus":  {
+                                "type":  "gauge",
+                                "contains":  "default",
+                                "values":  {
+                                               "min":  0,
+                                               "max":  3,
+                                               "value":  1
+                                           }
+                            },
+                    "endpoint_duration{endpoint:/auth/register}":  {
+                                                                       "type":  "trend",
+                                                                       "contains":  "time",
+                                                                       "values":  {
+                                                                                      "avg":  34.98756666666666,
+                                                                                      "min":  33.2754,
+                                                                                      "med":  34.9716,
+                                                                                      "max":  36.7157,
+                                                                                      "p(90)":  36.36688,
+                                                                                      "p(95)":  36.54129
+                                                                                  },
+                                                                       "thresholds":  {
+                                                                                          "avg\u003c=400":  {
+                                                                                                                "ok":  true
+                                                                                                            }
+                                                                                      }
+                                                                   },
+                    "http_req_receiving":  {
+                                               "type":  "trend",
+                                               "contains":  "time",
+                                               "values":  {
+                                                              "max":  1.5089,
+                                                              "p(90)":  0.8173800000000001,
+                                                              "p(95)":  0.9881999999999997,
+                                                              "avg":  0.30803595505617976,
+                                                              "min":  0,
+                                                              "med":  0
+                                                          }
+                                           },
+                    "endpoint_duration{endpoint:/products/{id}/stock}":  {
+                                                                             "type":  "trend",
+                                                                             "contains":  "time",
+                                                                             "values":  {
+                                                                                            "max":  2.4885,
+                                                                                            "p(90)":  2.3825,
+                                                                                            "p(95)":  2.4355,
+                                                                                            "avg":  1.7268999999999997,
+                                                                                            "min":  0.8697,
+                                                                                            "med":  1.5391
+                                                                                        },
+                                                                             "thresholds":  {
+                                                                                                "avg\u003c=400":  {
+                                                                                                                      "ok":  true
+                                                                                                                  }
+                                                                                            }
+                                                                         },
+                    "endpoint_duration{endpoint:/search/products}":  {
+                                                                         "type":  "trend",
+                                                                         "contains":  "time",
+                                                                         "values":  {
+                                                                                        "p(90)":  64.04878000000001,
+                                                                                        "p(95)":  65.53614,
+                                                                                        "avg":  58.91618888888888,
+                                                                                        "min":  51.7586,
+                                                                                        "med":  58.5464,
+                                                                                        "max":  67.0235
+                                                                                    },
+                                                                         "thresholds":  {
+                                                                                            "avg\u003c=400":  {
+                                                                                                                  "ok":  true
+                                                                                                              }
+                                                                                        }
+                                                                     },
+                    "endpoint_app_errors{endpoint:/users/me}":  {
+                                                                    "thresholds":  {
+                                                                                       "rate\u003c=0.01":  {
+                                                                                                               "ok":  true
+                                                                                                           }
+                                                                                   },
+                                                                    "type":  "rate",
+                                                                    "contains":  "default",
+                                                                    "values":  {
+                                                                                   "rate":  0,
+                                                                                   "passes":  0,
+                                                                                   "fails":  9
+                                                                               }
+                                                                },
+                    "http_req_tls_handshaking":  {
+                                                     "type":  "trend",
+                                                     "contains":  "time",
+                                                     "values":  {
+                                                                    "min":  0,
+                                                                    "med":  0,
+                                                                    "max":  0,
+                                                                    "p(90)":  0,
+                                                                    "p(95)":  0,
+                                                                    "avg":  0
+                                                                }
+                                                 },
+                    "endpoint_duration{endpoint:/categories}":  {
+                                                                    "thresholds":  {
+                                                                                       "avg\u003c=400":  {
+                                                                                                             "ok":  true
+                                                                                                         }
+                                                                                   },
+                                                                    "type":  "trend",
+                                                                    "contains":  "time",
+                                                                    "values":  {
+                                                                                   "min":  0.3915,
+                                                                                   "med":  0.8171,
+                                                                                   "max":  1.092,
+                                                                                   "p(90)":  0.9072,
+                                                                                   "p(95)":  0.9995999999999999,
+                                                                                   "avg":  0.7369666666666667
+                                                                               }
+                                                                },
+                    "endpoint_duration{endpoint:/cart}":  {
+                                                              "type":  "trend",
+                                                              "contains":  "time",
+                                                              "values":  {
+                                                                             "max":  2.997,
+                                                                             "p(90)":  2.87724,
+                                                                             "p(95)":  2.9371199999999997,
+                                                                             "avg":  1.8294333333333332,
+                                                                             "min":  0.9441,
+                                                                             "med":  1.6739
+                                                                         },
+                                                              "thresholds":  {
+                                                                                 "avg\u003c=400":  {
+                                                                                                       "ok":  true
+                                                                                                   }
+                                                                             }
+                                                          },
+                    "http_req_sending":  {
+                                             "values":  {
+                                                            "p(95)":  0,
+                                                            "avg":  0.016541573033707863,
+                                                            "min":  0,
+                                                            "med":  0,
+                                                            "max":  0.5097,
+                                                            "p(90)":  0
+                                                        },
+                                             "type":  "trend",
+                                             "contains":  "time"
+                                         },
+                    "http_req_waiting":  {
+                                             "type":  "trend",
+                                             "contains":  "time",
+                                             "values":  {
+                                                            "avg":  20.999985393258427,
+                                                            "min":  0.3282,
+                                                            "med":  1.7613,
+                                                            "max":  66.5452,
+                                                            "p(90)":  61.07802,
+                                                            "p(95)":  63.01562
+                                                        }
+                                         },
+                    "endpoint_duration{endpoint:/users/me}":  {
+                                                                  "type":  "trend",
+                                                                  "contains":  "time",
+                                                                  "values":  {
+                                                                                 "p(95)":  4.244559999999999,
+                                                                                 "avg":  1.6459666666666666,
+                                                                                 "min":  0.5918,
+                                                                                 "med":  1.1305,
+                                                                                 "max":  5.8474,
+                                                                                 "p(90)":  2.6417200000000007
+                                                                             },
+                                                                  "thresholds":  {
+                                                                                     "avg\u003c=400":  {
+                                                                                                           "ok":  true
+                                                                                                       }
+                                                                                 }
+                                                              },
+                    "iterations":  {
+                                       "type":  "counter",
+                                       "contains":  "default",
+                                       "values":  {
+                                                      "count":  9,
+                                                      "rate":  0.2230160072266702
+                                                  }
+                                   },
+                    "endpoint_app_errors{endpoint:/auth/login}":  {
+                                                                      "type":  "rate",
+                                                                      "contains":  "default",
+                                                                      "values":  {
+                                                                                     "passes":  0,
+                                                                                     "fails":  4,
+                                                                                     "rate":  0
+                                                                                 },
+                                                                      "thresholds":  {
+                                                                                         "rate\u003c=0.01":  {
+                                                                                                                 "ok":  true
+                                                                                                             }
+                                                                                     }
+                                                                  },
+                    "endpoint_app_errors{endpoint:/search/products}":  {
+                                                                           "thresholds":  {
+                                                                                              "rate\u003c=0.01":  {
+                                                                                                                      "ok":  true
+                                                                                                                  }
+                                                                                          },
+                                                                           "type":  "rate",
+                                                                           "contains":  "default",
+                                                                           "values":  {
+                                                                                          "passes":  0,
+                                                                                          "fails":  9,
+                                                                                          "rate":  0
+                                                                                      }
+                                                                       },
+                    "endpoint_app_errors{endpoint:/cart}":  {
+                                                                "type":  "rate",
+                                                                "contains":  "default",
+                                                                "values":  {
+                                                                               "fails":  9,
+                                                                               "rate":  0,
+                                                                               "passes":  0
+                                                                           },
+                                                                "thresholds":  {
+                                                                                   "rate\u003c=0.01":  {
+                                                                                                           "ok":  true
+                                                                                                       }
+                                                                               }
+                                                            },
+                    "http_reqs":  {
+                                      "contains":  "default",
+                                      "values":  {
+                                                     "count":  89,
+                                                     "rate":  2.2053805159081827
+                                                 },
+                                      "type":  "counter"
+                                  },
+                    "http_req_failed":  {
+                                            "contains":  "default",
+                                            "values":  {
+                                                           "rate":  0,
+                                                           "passes":  0,
+                                                           "fails":  89
+                                                       },
+                                            "type":  "rate"
+                                        },
+                    "endpoint_duration":  {
+                                              "values":  {
+                                                             "max":  67.0235,
+                                                             "p(90)":  61.07802,
+                                                             "p(95)":  63.1947,
+                                                             "avg":  21.32456292134832,
+                                                             "min":  0.3915,
+                                                             "med":  2.0108
+                                                         },
+                                              "type":  "trend",
+                                              "contains":  "time"
+                                          },
+                    "endpoint_app_errors{endpoint:/products/{id}}":  {
+                                                                         "thresholds":  {
+                                                                                            "rate\u003c=0.01":  {
+                                                                                                                    "ok":  true
+                                                                                                                }
+                                                                                        },
+                                                                         "type":  "rate",
+                                                                         "contains":  "default",
+                                                                         "values":  {
+                                                                                        "rate":  0,
+                                                                                        "passes":  0,
+                                                                                        "fails":  9
+                                                                                    }
+                                                                     },
+                    "endpoint_app_errors{endpoint:/auth/me}":  {
+                                                                   "values":  {
+                                                                                  "fails":  9,
+                                                                                  "rate":  0,
+                                                                                  "passes":  0
+                                                                              },
+                                                                   "thresholds":  {
+                                                                                      "rate\u003c=0.01":  {
+                                                                                                              "ok":  true
+                                                                                                          }
+                                                                                  },
+                                                                   "type":  "rate",
+                                                                   "contains":  "default"
+                                                               },
+                    "http_req_duration{expected_response:true}":  {
+                                                                      "values":  {
+                                                                                     "avg":  21.32456292134832,
+                                                                                     "min":  0.3915,
+                                                                                     "med":  2.0108,
+                                                                                     "max":  67.0235,
+                                                                                     "p(90)":  61.07802,
+                                                                                     "p(95)":  63.1947
+                                                                                 },
+                                                                      "type":  "trend",
+                                                                      "contains":  "time"
+                                                                  },
+                    "endpoint_app_errors":  {
+                                                "type":  "rate",
+                                                "contains":  "default",
+                                                "values":  {
+                                                               "rate":  0,
+                                                               "passes":  0,
+                                                               "fails":  89
+                                                           }
+                                            },
+                    "endpoint_duration{endpoint:/products}":  {
+                                                                  "thresholds":  {
+                                                                                     "avg\u003c=400":  {
+                                                                                                           "ok":  true
+                                                                                                       }
+                                                                                 },
+                                                                  "type":  "trend",
+                                                                  "contains":  "time",
+                                                                  "values":  {
+                                                                                 "p(90)":  61.92201,
+                                                                                 "p(95)":  62.475555,
+                                                                                 "avg":  52.80767000000001,
+                                                                                 "min":  1.0744,
+                                                                                 "med":  58.4981,
+                                                                                 "max":  63.0291
+                                                                             }
+                                                              },
+                    "endpoint_app_errors{endpoint:/products/{id}/stock}":  {
+                                                                               "values":  {
+                                                                                              "rate":  0,
+                                                                                              "passes":  0,
+                                                                                              "fails":  9
+                                                                                          },
+                                                                               "thresholds":  {
+                                                                                                  "rate\u003c=0.01":  {
+                                                                                                                          "ok":  true
+                                                                                                                      }
+                                                                                              },
+                                                                               "type":  "rate",
+                                                                               "contains":  "default"
+                                                                           },
+                    "vus_max":  {
+                                    "type":  "gauge",
+                                    "contains":  "default",
+                                    "values":  {
+                                                   "min":  3,
+                                                   "max":  3,
+                                                   "value":  3
+                                               }
+                                },
+                    "endpoint_app_errors{endpoint:/categories}":  {
+                                                                      "thresholds":  {
+                                                                                         "rate\u003c=0.01":  {
+                                                                                                                 "ok":  true
+                                                                                                             }
+                                                                                     },
+                                                                      "type":  "rate",
+                                                                      "contains":  "default",
+                                                                      "values":  {
+                                                                                     "rate":  0,
+                                                                                     "passes":  0,
+                                                                                     "fails":  9
+                                                                                 }
+                                                                  },
+                    "endpoint_app_errors{endpoint:/orders}":  {
+                                                                  "contains":  "default",
+                                                                  "values":  {
+                                                                                 "rate":  0,
+                                                                                 "passes":  0,
+                                                                                 "fails":  9
+                                                                             },
+                                                                  "thresholds":  {
+                                                                                     "rate\u003c=0.01":  {
+                                                                                                             "ok":  true
+                                                                                                         }
+                                                                                 },
+                                                                  "type":  "rate"
+                                                              },
+                    "endpoint_duration{endpoint:/products/{id}}":  {
+                                                                       "values":  {
+                                                                                      "avg":  2.2100222222222228,
+                                                                                      "min":  1.4951,
+                                                                                      "med":  1.9138,
+                                                                                      "max":  3.4248,
+                                                                                      "p(90)":  2.87976,
+                                                                                      "p(95)":  3.1522799999999997
+                                                                                  },
+                                                                       "thresholds":  {
+                                                                                          "avg\u003c=400":  {
+                                                                                                                "ok":  true
+                                                                                                            }
+                                                                                      },
+                                                                       "type":  "trend",
+                                                                       "contains":  "time"
+                                                                   },
+                    "data_sent":  {
+                                      "values":  {
+                                                     "count":  22993,
+                                                     "rate":  569.7563393514253
+                                                 },
+                                      "type":  "counter",
+                                      "contains":  "data"
+                                  },
+                    "http_req_blocked":  {
+                                             "values":  {
+                                                            "med":  0,
+                                                            "max":  34.6059,
+                                                            "p(90)":  0,
+                                                            "p(95)":  0,
+                                                            "avg":  0.4322179775280899,
+                                                            "min":  0
+                                                        },
+                                             "type":  "trend",
+                                             "contains":  "time"
+                                         },
+                    "iteration_duration":  {
+                                               "type":  "trend",
+                                               "contains":  "time",
+                                               "values":  {
+                                                              "p(95)":  9203.806919999999,
+                                                              "avg":  9193.5216,
+                                                              "min":  9184.039,
+                                                              "med":  9192.1183,
+                                                              "max":  9205.0468,
+                                                              "p(90)":  9202.56704
+                                                          }
+                                           },
+                    "endpoint_duration{endpoint:/auth/me}":  {
+                                                                 "thresholds":  {
+                                                                                    "avg\u003c=400":  {
+                                                                                                          "ok":  true
+                                                                                                      }
+                                                                                },
+                                                                 "type":  "trend",
+                                                                 "contains":  "time",
+                                                                 "values":  {
+                                                                                "avg":  1.012588888888889,
+                                                                                "min":  0.5105,
+                                                                                "med":  1.0334,
+                                                                                "max":  1.514,
+                                                                                "p(90)":  1.30288,
+                                                                                "p(95)":  1.40844
+                                                                            }
+                                                             },
+                    "endpoint_duration{endpoint:/orders}":  {
+                                                                "values":  {
+                                                                               "med":  58.9257,
+                                                                               "max":  67.002,
+                                                                               "p(90)":  65.16024,
+                                                                               "p(95)":  66.08112,
+                                                                               "avg":  60.10057777777778,
+                                                                               "min":  53.2517
+                                                                           },
+                                                                "thresholds":  {
+                                                                                   "avg\u003c=400":  {
+                                                                                                         "ok":  true
+                                                                                                     }
+                                                                               },
+                                                                "type":  "trend",
+                                                                "contains":  "time"
+                                                            },
+                    "data_received":  {
+                                          "type":  "counter",
+                                          "contains":  "data",
+                                          "values":  {
+                                                         "count":  67662,
+                                                         "rate":  1676.6343423301064
+                                                     }
+                                      },
+                    "http_req_duration":  {
+                                              "type":  "trend",
+                                              "contains":  "time",
+                                              "values":  {
+                                                             "med":  2.0108,
+                                                             "max":  67.0235,
+                                                             "p(90)":  61.07802,
+                                                             "p(95)":  63.1947,
+                                                             "avg":  21.32456292134832,
+                                                             "min":  0.3915
+                                                         }
+                                          }
+                }
+}
